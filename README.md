@@ -21,19 +21,15 @@ Analista de dados em Minas Gerais. Atuo na FVN Consultoria com dados públicos d
 
 ## Projetos em destaque
 
-### 1. Monitor de Vagas Júnior com Telegram
-Script em Python que coleta vagas em um site de RH, usa IA para avaliar se são de nível júnior e envia as selecionadas ao Telegram. Execução automatizada com GitHub Actions (CI/CD).
-[Ver projeto](https://github.com/Josalison/job-bot-junior)
-
-### 2. Books to Scrape - Pipeline ETL Incremental
+### 1. Books to Scrape - Pipeline ETL Incremental
 Este repositório contém uma solução completa de Engenharia de Dados que realiza a extração, armazenamento e geração de relatórios de dados de livros utilizando Python, SQLite, Pandas e GitHub Actions.
 [Ver projeto](https://github.com/Josalison/python-etl-pipeline)
 
-### 3. Automação, Processamento de Dados e Monitoramento de Segurança
+### 2. Automação, Processamento de Dados e Monitoramento de Segurança
 O sistema simula a coleta de logs de catracas/acessos, processa e valida regras de risco em Python, armazena os registros em um banco de dados relacional e disponibiliza um painel interativo para análise de incidentes.
-[Ver projeto](https://github.com/Josalison/projeto-de-automacao-com-BD.)
+[Ver projeto](https://github.com/Josalison/monitoramento-acessos)
 
-### 4. Dashboard SAC Power BI
+### 3. Dashboard SAC Power BI
 <img width="1335" height="747" alt="image" src="https://github.com/user-attachments/assets/7ff4d3be-c099-47ca-b948-14e41ae49dee" />
 
 
