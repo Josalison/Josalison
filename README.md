@@ -31,7 +31,7 @@ Este repositório contém uma solução completa de Engenharia de Dados que real
 
 ### 3. Automação, Processamento de Dados e Monitoramento de Segurança
 O sistema simula a coleta de logs de catracas/acessos, processa e valida regras de risco em Python, armazena os registros em um banco de dados relacional e disponibiliza um painel interativo para análise de incidentes.
-[Ver projeto](https://github.com/Josalison/python-etl-pipeline)
+[Ver projeto](https://github.com/Josalison/projeto-de-automacao-com-BD.)
 
 ### 4. Dashboard SAC Power BI
 <img width="1335" height="747" alt="image" src="https://github.com/user-attachments/assets/7ff4d3be-c099-47ca-b948-14e41ae49dee" />
